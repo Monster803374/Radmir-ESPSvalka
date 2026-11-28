@@ -1,2 +1,5 @@
 # Radmir-ESPSvalka
- Allows you to see items in a junkyard
+Всем Привет!
+Чтоб у вас работало Вх На Свалку, вам нужно файл Svalka.asi перекинуть в корневую папку радмира а именно в (RADMIR Games\RADMIR CRMP<-)
+После этого у вас должно все работать
+Меню открываеться на кнопку end
