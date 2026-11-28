@@ -75,7 +75,7 @@ UINT WINAPI GetRawInputDataHook(HRAWINPUT hRawInput, UINT uiCommand, LPVOID pDat
 }
 
 LRESULT CALLBACK WindowProcess(HWND window, UINT message, WPARAM wideParam, LPARAM longParam) {
-    if (GetAsyncKeyState(VK_NUMPAD5) & 1) {
+    if (GetAsyncKeyState(VK_END) & 1) {
         gui::open = !gui::open;
 
         if (gui::open) {
